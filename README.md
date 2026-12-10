@@ -1,2 +1,7 @@
-# replykit
-Library of ready-to-use customer support replies, organised by topic and versioned with releases
+# ReplyKit
+
+Ready-to-use replies for customer support tickets.
+
+## Files
+- `replies.md` - support replies by topic
+- `CHANGELOG.md` - release history
